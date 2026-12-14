@@ -1,0 +1,4 @@
+name = [TABS] Stronger Guns Patch
+author = TheLocalFemboy
+description = WARNING: Downloading from workshop alone is not enough. See Options for instructions.
+tags = Patch, Guns

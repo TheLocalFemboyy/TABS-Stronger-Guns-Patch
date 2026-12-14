@@ -1,0 +1,1984 @@
+﻿weapon ID or name,bonus radius (m),source
+tabs-pp19bizon,0.2,3851845883/weapons/pkm/TABS/scripts/tools/pp19bizon.lua
+tabs-vis100,0.13,3851845883/weapons/pkm/TABS/scripts/tools/vis100.lua
+tabs-squad-dvl10,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-dvl10.lua
+tabs-svu,0.35,3851845883/weapons/pkm/TABS/scripts/tools/svu.lua
+tabs-m870,0.22,3851845883/weapons/pkm/TABS/scripts/tools/m870.lua
+tabs-squad-m700,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-m700.lua
+tabs-fgm-148,1.25,3851845883/weapons/pkm/TABS/scripts/tools/fgm-148.lua
+tabs-dvl10,0.4,3851845883/weapons/pkm/TABS/scripts/tools/dvl10.lua
+tabs-squad-makarov,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-makarov.lua
+tabs-squad-g36,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-g36.lua
+tabs-mp-40,0.2,3851845883/weapons/pkm/TABS/scripts/tools/mp-40.lua
+tabs-m14,0.35,3851845883/weapons/pkm/TABS/scripts/tools/m14.lua
+tabs-squad-deagle,0.19,3851845883/weapons/pkm/TABS/scripts/tools/squad-deagle.lua
+tabs-mg34,0.43,3851845883/weapons/pkm/TABS/scripts/tools/mg34.lua
+tabs-pb,0.13,3851845883/weapons/pkm/TABS/scripts/tools/pb.lua
+tabs-squad-ak-12,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-ak-12.lua
+tabs-panzerfaust30,1.25,3851845883/weapons/pkm/TABS/scripts/tools/panzerfaust30.lua
+tabs-m82a3,0.65,3851845883/weapons/pkm/TABS/scripts/tools/m82a3.lua
+tabs-squad-thompson,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-thompson.lua
+tabs-squad-lebelm93,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-lebelm93.lua
+tabs-squad-m82a3,0.65,3851845883/weapons/pkm/TABS/scripts/tools/squad-m82a3.lua
+tabs-squad-oc14-groza,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-oc14-groza.lua
+tabs-squad-vis100,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-vis100.lua
+tabs-m9a1,0.13,3851845883/weapons/pkm/TABS/scripts/tools/m9a1.lua
+tabs-ak-12,0.27,3851845883/weapons/pkm/TABS/scripts/tools/ak-12.lua
+tabs-m4a1,0.27,3851845883/weapons/pkm/TABS/scripts/tools/m4a1.lua
+tabs-squad-ptrs-41,0.65,3851845883/weapons/pkm/TABS/scripts/tools/squad-ptrs-41.lua
+tabs-squad-m9a1,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-m9a1.lua
+tabs-squad-m14,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-m14.lua
+tabs-squad-m16,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-m16.lua
+tabs-squad-stg44,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-stg44.lua
+tabs-mosin,0.4,3851845883/weapons/pkm/TABS/scripts/tools/mosin.lua
+tabs-squad-m72,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-m72.lua
+tabs-squad-pp19bizon,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-pp19bizon.lua
+tabs-squad-mp5,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-mp5.lua
+tabs-squad-g17,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-g17.lua
+tabs-m240,0.43,3851845883/weapons/pkm/TABS/scripts/tools/m240.lua
+tabs-squad-m249,0.32,3851845883/weapons/pkm/TABS/scripts/tools/squad-m249.lua
+tabs-squad-rshg-2,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-rshg-2.lua
+tabs-g36,0.27,3851845883/weapons/pkm/TABS/scripts/tools/g36.lua
+tabs-deagle,0.19,3851845883/weapons/pkm/TABS/scripts/tools/deagle.lua
+tabs-akm,0.27,3851845883/weapons/pkm/TABS/scripts/tools/akm.lua
+tabs-squad-scar-l,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-scar-l.lua
+tabs-m16,0.27,3851845883/weapons/pkm/TABS/scripts/tools/m16.lua
+tabs-m1bazooka,1.25,3851845883/weapons/pkm/TABS/scripts/tools/m1bazooka.lua
+tabs-vz61,0.2,3851845883/weapons/pkm/TABS/scripts/tools/vz61.lua
+tabs-hk416,0.27,3851845883/weapons/pkm/TABS/scripts/tools/hk416.lua
+tabs-as-val,0.27,3851845883/weapons/pkm/TABS/scripts/tools/as-val.lua
+tabs-g3,0.35,3851845883/weapons/pkm/TABS/scripts/tools/g3.lua
+tabs-kar98k,0.4,3851845883/weapons/pkm/TABS/scripts/tools/kar98k.lua
+tabs-squad-m1garand,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-m1garand.lua
+tabs-mp5,0.2,3851845883/weapons/pkm/TABS/scripts/tools/mp5.lua
+tabs-m1873,0.19,3851845883/weapons/pkm/TABS/scripts/tools/m1873.lua
+tabs-oc14-groza,0.27,3851845883/weapons/pkm/TABS/scripts/tools/oc14-groza.lua
+tabs-rgm40,0.85,3851845883/weapons/pkm/TABS/scripts/tools/rgm40.lua
+tabs-squad-pp19-01vityaz,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-pp19-01vityaz.lua
+tabs-squad-vz61,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-vz61.lua
+tabs-thompson,0.2,3851845883/weapons/pkm/TABS/scripts/tools/thompson.lua
+tabs-squad-saiga-12,0.22,3851845883/weapons/pkm/TABS/scripts/tools/squad-saiga-12.lua
+tabs-mg42,0.43,3851845883/weapons/pkm/TABS/scripts/tools/mg42.lua
+tabs-squad-ppsh41,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-ppsh41.lua
+tabs-squad-iwitavor,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-iwitavor.lua
+tabs-squad-hk416,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-hk416.lua
+tabs-squad-m240,0.43,3851845883/weapons/pkm/TABS/scripts/tools/squad-m240.lua
+tabs-msbsgrot,0.27,3851845883/weapons/pkm/TABS/scripts/tools/msbsgrot.lua
+tabs-squad-pp91kedr,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-pp91kedr.lua
+tabs-auto5,0.22,3851845883/weapons/pkm/TABS/scripts/tools/auto5.lua
+tabs-squad-sks,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-sks.lua
+tabs-pkm-standalone,0.43,3851845883/weapons/pkm/TABS/scripts/tools/pkm.lua
+tabs-makarov,0.13,3851845883/weapons/pkm/TABS/scripts/tools/makarov.lua
+tabs-squad-auto5,0.22,3851845883/weapons/pkm/TABS/scripts/tools/squad-auto5.lua
+tabs-ak-5c,0.27,3851845883/weapons/pkm/TABS/scripts/tools/ak-5c.lua
+tabs-scar-h,0.35,3851845883/weapons/pkm/TABS/scripts/tools/scar-h.lua
+tabs-m249,0.32,3851845883/weapons/pkm/TABS/scripts/tools/m249.lua
+tabs-ak-74,0.27,3851845883/weapons/pkm/TABS/scripts/tools/ak-74.lua
+tabs-squad-mg42,0.43,3851845883/weapons/pkm/TABS/scripts/tools/squad-mg42.lua
+tabs-aug-a2,0.27,3851845883/weapons/pkm/TABS/scripts/tools/aug-a2.lua
+tabs-aks-74u,0.27,3851845883/weapons/pkm/TABS/scripts/tools/aks-74u.lua
+tabs-squad-aps,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-aps.lua
+tabs-m1911,0.13,3851845883/weapons/pkm/TABS/scripts/tools/m1911.lua
+tabs-squad-g3,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-g3.lua
+tabs-svd,0.35,3851845883/weapons/pkm/TABS/scripts/tools/svd.lua
+tabs-nagant,0.13,3851845883/weapons/pkm/TABS/scripts/tools/nagant.lua
+tabs-squad-sr-3,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-sr-3.lua
+tabs-squad-as-val,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-as-val.lua
+tabs-g17,0.13,3851845883/weapons/pkm/TABS/scripts/tools/g17.lua
+tabs-squad-aug-a2,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-aug-a2.lua
+tabs-scar-l,0.27,3851845883/weapons/pkm/TABS/scripts/tools/scar-l.lua
+tabs-sv98,0.4,3851845883/weapons/pkm/TABS/scripts/tools/sv98.lua
+tabs-squad-mosin,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-mosin.lua
+tabs-ppsh41,0.2,3851845883/weapons/pkm/TABS/scripts/tools/ppsh41.lua
+tabs-squad-svu,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-svu.lua
+tabs-m700,0.4,3851845883/weapons/pkm/TABS/scripts/tools/m700.lua
+tabs-iwitavor,0.27,3851845883/weapons/pkm/TABS/scripts/tools/iwitavor.lua
+tabs-fm2429,0.32,3851845883/weapons/pkm/TABS/scripts/tools/fm2429.lua
+tabs-squad-m1911,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-m1911.lua
+tabs-squad-ks-23,0.22,3851845883/weapons/pkm/TABS/scripts/tools/squad-ks-23.lua
+tabs-squad-panzerfaust30,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-panzerfaust30.lua
+tabs-pp91kedr,0.2,3851845883/weapons/pkm/TABS/scripts/tools/pp91kedr.lua
+tabs-squad-akm,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-akm.lua
+tabs-pp19-01vityaz,0.2,3851845883/weapons/pkm/TABS/scripts/tools/pp19-01vityaz.lua
+tabs-squad-ak-5c,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-ak-5c.lua
+tabs-m72,1.25,3851845883/weapons/pkm/TABS/scripts/tools/m72.lua
+tabs-squad-mp-40,0.2,3851845883/weapons/pkm/TABS/scripts/tools/squad-mp-40.lua
+tabs-squad-msbsgrot,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-msbsgrot.lua
+tabs-squad-pb,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-pb.lua
+tabs-sr-3,0.27,3851845883/weapons/pkm/TABS/scripts/tools/sr-3.lua
+tabs-sks,0.27,3851845883/weapons/pkm/TABS/scripts/tools/sks.lua
+tabs-saiga-12,0.22,3851845883/weapons/pkm/TABS/scripts/tools/saiga-12.lua
+tabs-squad-fm2429,0.32,3851845883/weapons/pkm/TABS/scripts/tools/squad-fm2429.lua
+tabs-ks-23,0.22,3851845883/weapons/pkm/TABS/scripts/tools/ks-23.lua
+tabs-squad-rpg7,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-rpg7.lua
+tabs-rshg-2,1.25,3851845883/weapons/pkm/TABS/scripts/tools/rshg-2.lua
+tabs-rpg7,1.25,3851845883/weapons/pkm/TABS/scripts/tools/rpg7.lua
+tabs-squad-aks-74u,0.27,3851845883/weapons/pkm/TABS/scripts/tools/squad-aks-74u.lua
+tabs-aps,0.13,3851845883/weapons/pkm/TABS/scripts/tools/aps.lua
+tabs-squad-m1bazooka,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-m1bazooka.lua
+tabs-lebelm93,0.4,3851845883/weapons/pkm/TABS/scripts/tools/lebelm93.lua
+tabs-squad-nagant,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-nagant.lua
+tabs-luger,0.13,3851845883/weapons/pkm/TABS/scripts/tools/luger.lua
+tabs-squad-kar98k,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-kar98k.lua
+tabs-squad-m1873,0.19,3851845883/weapons/pkm/TABS/scripts/tools/squad-m1873.lua
+tabs-squad-rgm40,0.85,3851845883/weapons/pkm/TABS/scripts/tools/squad-rgm40.lua
+tabs-squad-scar-h,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-scar-h.lua
+tabs-stg44,0.27,3851845883/weapons/pkm/TABS/scripts/tools/stg44.lua
+tabs-rpg26,1.25,3851845883/weapons/pkm/TABS/scripts/tools/rpg26.lua
+tabs-squad-m870,0.22,3851845883/weapons/pkm/TABS/scripts/tools/squad-m870.lua
+tabs-squad-mg34,0.43,3851845883/weapons/pkm/TABS/scripts/tools/squad-mg34.lua
+tabs-panzerfaust60,1.25,3851845883/weapons/pkm/TABS/scripts/tools/panzerfaust60.lua
+tabs-squad-sv98,0.4,3851845883/weapons/pkm/TABS/scripts/tools/squad-sv98.lua
+tabs-squad-luger,0.13,3851845883/weapons/pkm/TABS/scripts/tools/squad-luger.lua
+tabs-squad-svd,0.35,3851845883/weapons/pkm/TABS/scripts/tools/squad-svd.lua
+tabs-ptrs-41,0.65,3851845883/weapons/pkm/TABS/scripts/tools/ptrs-41.lua
+tabs-squad-rpg26,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-rpg26.lua
+tabs-m1garand,0.35,3851845883/weapons/pkm/TABS/scripts/tools/m1garand.lua
+tabs-squad-panzerfaust60,1.25,3851845883/weapons/pkm/TABS/scripts/tools/squad-panzerfaust60.lua
+tabs-ak-74-standalone,0.27,3851845883/weapons/ak/TABS/scripts/tools/ak-74.lua
+tabs-m4a1-standalone,0.27,3851845883/weapons/m4/TABS/scripts/tools/m4a1-standalone.lua
+PKT,0.23,3148143301/TABS/example_vehicle_script.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-80/T80.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-80/T80.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-80/T80.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-80/T80.lua
+2A46M-4,1.52,3148143301/main/P-47s Props/T-80/T80.lua
+LP-83,1.82,3148143301/main/P-47s Props/T-80/T80.lua
+PKT,0.23,3148143301/main/P-47s Props/T-80/T80.lua
+NSVT,0.29,3148143301/main/P-47s Props/T-80/T80.lua
+2A21,1.41,3148143301/main/P-47s Props/T-64/T64.lua
+2A26,1.52,3148143301/main/P-47s Props/T-64/T64.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-64/T64.lua
+2A46M-5,1.52,3148143301/main/P-47s Props/T-64/T64.lua
+PKT,0.23,3148143301/main/P-47s Props/T-64/T64.lua
+NSVT,0.29,3148143301/main/P-47s Props/T-64/T64.lua
+2A46M,1.52,3148143301/main/P-47s Props/T-72/T72.lua
+2A46M-1,1.52,3148143301/main/P-47s Props/T-72/T72.lua
+2A46M-5,1.52,3148143301/main/P-47s Props/T-72/T72.lua
+PKT,0.23,3148143301/main/P-47s Props/T-72/T72.lua
+NSVT,0.29,3148143301/main/P-47s Props/T-72/T72.lua
+NAVY EMG,2.4,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M240B,0.23,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M240B,0.23,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+CKEM,2.4,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+CKEM,2.4,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+GAU-20,0.29,3148143301/TABS/scripts/New folder/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M68A1,1.3,3148143301/TABS/vehicles/French/Cold War/Tanks/MBT/Leclerc/Leclerc Lua.lua
+M256,1.47,3148143301/TABS/vehicles/French/Cold War/Tanks/MBT/Leclerc/Leclerc Lua.lua
+M240B,0.23,3148143301/TABS/vehicles/French/Cold War/Tanks/MBT/Leclerc/Leclerc Lua.lua
+M240B,0.23,3148143301/TABS/vehicles/French/Cold War/Tanks/MBT/Leclerc/Leclerc Lua.lua
+M2,0.29,3148143301/TABS/vehicles/French/Cold War/Tanks/MBT/Leclerc/Leclerc Lua.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+M1919,0.23,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+M2,0.29,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+M2,0.29,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/lvt/French-lvt.lua
+75mm SA50 L/57 cannon,0.97,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/AMX13/Amx13.lua
+MAC 31 machinegun,0.23,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/AMX13/Amx13.lua
+75mm SA35 L/47 cannon,0.97,3148143301/TABS/vehicles/French/Cold War/Tanks/Light Tanks/AMX13/Amx13.lua
+47mm SA35 L/32 cannon,0.67,3148143301/TABS/vehicles/French/WW2/Artillery/Weapons.lua
+MAC 31 machinegun,0.23,3148143301/TABS/vehicles/French/WW2/Artillery/Weapons.lua
+75mm SA35 L/47 cannon,0.97,3148143301/TABS/vehicles/French/WW2/Artillery/Weapons.lua
+25mm SA mle 1934,0.42,3148143301/TABS/vehicles/French/WW2/Artillery/AT Guns/25mm SA/25mm SA mle 1934.lua
+47mm SA35 L/32 cannon,0.67,3148143301/TABS/vehicles/French/WW2/Tanks/Medium Tanks/Somua s35/Somua s35.lua
+MAC 31 machinegun,0.23,3148143301/TABS/vehicles/French/WW2/Tanks/Medium Tanks/Somua s35/Somua s35.lua
+75mm SA35 L/47 cannon,0.97,3148143301/TABS/vehicles/French/WW2/Tanks/Medium Tanks/Somua s35/Somua s35.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M7 Cannon,0.99,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M1919,0.23,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+M2HB browning,0.29,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+T34 Calliope,1.4,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+T40/M17 Whiz-Bang,2.13,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+Flamethrower,1.4,3148143301/TABS/vehicles/French/WW2/Tanks/Lend-Lease/M4 Sherman/Sherman Series (FR).lua
+25mm SA mle 1934,0.42,3148143301/TABS/vehicles/French/WW2/Tanks/Light Tanks/AMR 35/AMR 35.lua
+MAC 31 machinegun,0.23,3148143301/TABS/vehicles/French/WW2/Tanks/Light Tanks/AMR 35/AMR 35.lua
+37mm SA mle 1918,0.56,3148143301/TABS/vehicles/French/WW2/Tanks/Light Tanks/FCM 36/FCM 36.lua
+MAC 31 machinegun,0.23,3148143301/TABS/vehicles/French/WW2/Tanks/Light Tanks/FCM 36/FCM 36.lua
+Puteaux SA 18 L/21,0.56,3148143301/TABS/vehicles/French/WW1/Light Tanks/Renault_FT/RenaultFT.lua
+Hotchkiss Mle.1914,0.24,3148143301/TABS/vehicles/French/WW1/Light Tanks/Renault_FT/RenaultFT.lua
+Bren Gun,0.23,"3148143301/TABS/vehicles/Australia/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/Universal Carrier/Universal Carrier.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/Australia/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/Universal Carrier/Universal Carrier.lua"
+Vickers Gas-Operated No.1 Mk.I,0.23,3148143301/TABS/vehicles/Australia/WW2/Artillery/AA Guns/Vickers K/Vickers K.lua
+Twin Vickers Gas-Operated No.1 Mk.I,0.23,3148143301/TABS/vehicles/Australia/WW2/Artillery/AA Guns/Vickers K/Vickers K.lua
+OQF 2 Pounder,0.59,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Besa,0.24,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+"Projector, Hedgehog, (Aust), No.1, Mk.1",2.16,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+QF 3-inch Howitzer,0.99,3148143301/TABS/vehicles/Australia/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Obice da 100/17 Mod. 16,1.25,"3148143301/TABS/vehicles/Italy/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Lancia/Lancia 3ro/Lancia 3ro.lua"
+Cannone da 47/32 Mod.1935,0.67,"3148143301/TABS/vehicles/Italy/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Lancia/Lancia 3ro/Lancia 3ro.lua"
+Breda Mod.1938,0.24,"3148143301/TABS/vehicles/Italy/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Lancia/Lancia 3ro/Lancia 3ro.lua"
+Twin Breda Mod.1938,0.24,"3148143301/TABS/vehicles/Italy/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Lancia/Lancia 3ro/Lancia 3ro.lua"
+75mm SA35 L/47 cannon,0.97,"3148143301/TABS/vehicles/Italy/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Lancia/Lancia 3ro/Lancia 3ro.lua"
+Cannone da 47/32 Mod.1935,0.67,3148143301/TABS/vehicles/Italy/WW2/Tanks/Medium Tanks/Carro Armato M13 40/M13 40.lua
+Cannone da 47/32 Mod.1935,0.67,3148143301/TABS/vehicles/Italy/WW2/Tanks/Medium Tanks/Carro Armato M13 40/M13 40.lua
+Breda Mod.1938,0.24,3148143301/TABS/vehicles/Italy/WW2/Tanks/Medium Tanks/Carro Armato M13 40/M13 40.lua
+Twin Breda Mod.1938,0.24,3148143301/TABS/vehicles/Italy/WW2/Tanks/Medium Tanks/Carro Armato M13 40/M13 40.lua
+75mm SA35 L/47 cannon,0.97,3148143301/TABS/vehicles/Italy/WW2/Tanks/Medium Tanks/Carro Armato M13 40/M13 40.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+9K-133,1.63,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+9K-111,1.47,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+ZU-23-2,0.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+SPG-9,0.95,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+DSHK,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+Kord,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+VOG-30,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Weapons.lua
+14.5mm KPVT,0.31,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Brdm/brdm.lua"
+PKMT,0.23,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Brdm/brdm.lua"
+DShK,0.29,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Brdm/brdm.lua"
+ZPTU-2,0.31,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40/btr-40A.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40/btr-40A.lua"
+M101A1,1.3,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40/btr-40A.lua"
+BM-21 Grad,1.49,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40/btr-40A.lua"
+2A42,0.48,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+9K-113,1.63,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+VOG-30,0.48,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+NSVT,0.29,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+2A42,0.48,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+9K-113,1.63,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+VOG-30,0.48,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+NSVT,0.29,"3148143301/TABS/vehicles/Soviet Union/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Artillery/Artillery.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Artillery/Artillery.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Artillery/Artillery/Artillery.lua
+S-68 57mm Cannon,0.78,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/SPAA/ZSU-57-2/ZSU-57-2.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-4,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+LP-83,1.82,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+NSVT,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/T80.lua
+LP-83,1.82,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-80/Object_292.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+3M7 ATGM,2.13,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+SGMT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-62/T-62.lua
+D-10T,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+SGMT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+SGMT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A46M,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+NSVT,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+6P49MT Kord,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-90/T90.lua
+D-68,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A21,1.41,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A26,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A46,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A46-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+NSVT,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/T-72/T72.lua
+2A83,1.82,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/Object 195/Object 195.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/MBT/Object 195/Object 195.lua
+Ch-51M,0.78,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+M101A1,1.3,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+KPVT,0.31,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BTR/BTR-80.lua
+2A72,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BTR/BTR-80.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BTR/BTR-80.lua
+2A46M,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+9M-120 Ataka,1.58,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+NSVT,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+6P49MT Kord,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMPT/BMPT.lua
+2A28,0.95,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+AG-30,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+9M14,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-113,1.63,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-133,1.82,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/BMP.lua
+2A28,0.95,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/PBV501.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/PBV501.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/PBV501.lua
+9M14,1.52,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/PBV501.lua
+9K-113,1.63,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/bmp/PBV501.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+KORD,0.29,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+M101A1,1.3,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+2A42,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+2A70,1.25,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+2A72,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+RPK-74M,0.22,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+AG-30,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+AGS-17,0.48,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+9K-113,1.63,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+9K-133,1.82,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+D-56T,0.99,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+D-56TM,0.99,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+D-56TS,0.99,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+SGMT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+52-P-271,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+PKT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+DSHK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Weapons.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Artillery/Artillery.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Artillery/Artillery.lua
+52-P-271,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Artillery/M-30 - D-1/M - D.lua
+52-P-271,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/Artillery/Br Howitzers/Br.lua
+52-P-271,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/AT Guns/Zis-2&3/Zis.lua
+1-K,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/AT Guns/1-K & 53-K/1-K.lua
+53-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/AT Guns/1-K & 53-K/1-K.lua
+M-42 Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Artillery/AT Guns/1-K & 53-K/1-K.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+D-10T,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+D-25T,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-44/T-44 Series.lua
+LB-1,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Medium Tanks/T-34/T-34 Series.lua
+D-25T,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+D-25T,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+S-34,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+DShKM,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/IS Series/IS Series.lua
+M-10T,1.82,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+F-30,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+F-32,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+ZIS-5,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+D-25T,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+S-34,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+ZIS-6,1.33,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+20mm TNSh,0.37,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+M-10T,1.82,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV Series.lua
+M-10T,1.82,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+F-30,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+L-11,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+ZIS-5,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+D-25T,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+S-34,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+ZIS-6,1.33,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+20mm TNSh,0.37,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+M-10T,1.82,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/KV Series/KV-6.lua
+QF 2-pounder Cannon,0.59,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+6pdr OQF MK.V Cannon,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+75mm OQF MK.V Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+OQF 3-inch Howitzer Mk I,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+QF 95mm Howitzer,1.19,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+Petard Mortar,2.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Churchill/Churchill Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+OQF 2-Pdr MK.X,0.59,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+Besa,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+Hedgehog Mortar Thrower,2.16,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+QF 3-Inch Howitzer,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+OQF 6-Pdr MK.III,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+OQF 6-Pdr MK.V,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+75mm MK.V Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Valentine/Valentine Tanks Soviet.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M7 Cannon,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+T34 Calliope,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+T40/M17 Whiz-Bang,2.13,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M4 Sherman/Sherman Series.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3 Lee/M3 Lee(Soviet).lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3 Lee/M3 Lee(Soviet).lua
+M101A1,1.3,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3 Lee/M3 Lee(Soviet).lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3 Lee/M3 Lee(Soviet).lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3 Lee/M3 Lee(Soviet).lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3A1 Stuart/Soviet Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3A1 Stuart/Soviet Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3A1 Stuart/Soviet Stuart Series.lua
+M2,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3A1 Stuart/Soviet Stuart Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/M3A1 Stuart/Soviet Stuart Series.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+Twin M1919s,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+M2,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/Stuart/Stuart Series.lua
+OQF 2 Pounder,0.59,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+Besa,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+Hedgehog Mortar Thrower,2.16,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+QF 3-inch Howitzer,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+F-95 [Zis-5],0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Lend-Lease Vehicles/A12 Matilda II/A12 Matilda Soviet.lua
+D-10T,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+D-25S,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+LB-1,1.25,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+122mm M-30 Howitzer,1.49,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Tank destroyers/SU-T34/SU(T-34) Series.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-V/T-V.lua
+MG42,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-V/T-V.lua
+MG34,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-V/T-V.lua
+MG34,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-V/T-V.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+MG42,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+MG34,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-IV/T-IV.lua
+3.7cm KwK36,0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+Flamethrower,0.3,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+MG42,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+MG34,0.24,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Captured Tanks/T-III/T-III.lua
+20mm TNSh,0.37,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+KT-28,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-60/T-60.lua
+B-3(5K),0.56,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+KT-28,0.99,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/T-26/T-26 Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/BT Series/BT Series.lua
+20-K Cannon,0.65,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/BT Series/BT Series.lua
+TT-250 Tank Torpedo,2.4,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/BT Series/BT Series.lua
+DT,0.23,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/BT Series/BT Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Soviet Union/WW2/Tanks/Light Tanks/BT Series/BT Series.lua
+testcannon,1.3,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+M2,0.29,3148143301/TABS/vehicles/Poland/Cold War/Tanks/MBT/Leopard 2/Leopard 2 PL.lua
+Puteaux Wz.18 L/21,0.56,"3148143301/TABS/vehicles/Poland/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Ursus A/wz29 armored car.lua"
+Ckm Wz.25 Hotchkiss,0.24,"3148143301/TABS/vehicles/Poland/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Ursus A/wz29 armored car.lua"
+Wz.37 Cannon,0.56,3148143301/TABS/vehicles/Poland/WW2/Artillery/AT guns/Wz. 1936/Wz 1936.lua
+Wz.37 Cannon,0.56,3148143301/TABS/vehicles/Poland/WW2/Tanks/Tank Destroyers/Pzinz 160/PZinz 160.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Tank Destroyers/Pzinz 160/PZinz 160.lua
+Nkm wz.38 FK,0.37,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/Pzinz_130/PZInz 130.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/Pzinz_130/PZInz 130.lua
+Wz.37 Cannon,0.56,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/10TP/10tp.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/10TP/10tp.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp dw.lua
+37 mm Wz.37 Cannon,0.56,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp.lua
+7.92 mm Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp.lua
+37 mm Puteaux Wz.18 L/21,0.56,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp.lua
+7.92 mm Ckm Wz.25 Hotchkiss,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp.lua
+13.2 mm Nkm Wz.30 Hotchkiss,0.3,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/7tp.lua
+Ckm Wz.25 Hotchkiss,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/7TP/wz25.lua
+Nkm wz.38 FK,0.37,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/TK Series/TK series.lua
+Puteaux Wz.18 L/21,0.56,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/TK Series/TK series.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/TK Series/TK series.lua
+Ckm Wz.25 Hotchkiss,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/TK Series/TK series.lua
+Nkm wz.38 FK,0.37,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/4TP/4tp.lua
+Ckm Wz.30,0.24,3148143301/TABS/vehicles/Poland/WW2/Tanks/Light Tanks/4TP/4tp.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-4,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+NSVT,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-80/T80.lua
+testcannon,1.3,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+M2,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/Leopard 2/Leopard 2 UA.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-62/T-62.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-62/T-62.lua
+DShK,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-62/T-62.lua
+D-10T,1.25,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A46M,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/MBT/T-72/T72.lua
+m168,0.37,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+TOW,1.55,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+M73,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+M10-8 Flamethrower,1.4,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/M113/M113.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+35mm Bushmaster III,0.53,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+MK44 Bushmaster II,0.48,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+RBS-56 BILL-2,1.8,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+AKERON,1.58,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+7.62mm PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+M2,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/CV90/cv90.lua
+M240B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Stryker/Stryker.lua
+M240B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Stryker/Stryker.lua
+M2,0.29,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Stryker/Stryker.lua
+M68A1,1.3,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Stryker/Stryker.lua
+M242,0.42,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Bradley/Bradley.lua
+ADATS,1.47,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Bradley/Bradley.lua
+M240B,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/Bradley/Bradley.lua
+KPVT,0.31,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/BTR/BTR-80.lua
+2A72,0.48,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/BTR/BTR-80.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/BTR/BTR-80.lua
+2A42,0.48,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-113,1.63,3148143301/TABS/vehicles/Ukraine/Cold War/Tanks/IFV/bmp/BMP.lua
+m168,0.37,"3148143301/TABS/vehicles/United Mates/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+TOW,1.55,"3148143301/TABS/vehicles/United Mates/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/United Mates/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/United Mates/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M2,0.29,"3148143301/TABS/vehicles/United Mates/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M68A1,1.3,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M256,1.47,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M256,1.47,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M2,0.29,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M68A1,1.3,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M256,1.47,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M256,1.47,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M2,0.29,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+2A46M,1.52,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/MBT/T-72/T72.lua
+m168,0.37,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+TOW,1.55,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+M73,0.23,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+M10-8 Flamethrower,1.4,3148143301/TABS/vehicles/United Mates/Cold war/Tanks/IFV/M113/M113.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+9K-133,1.63,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+SPG-9,0.95,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+DSHK,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+Kord,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+VOG-30,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Weapons.lua
+m168,0.37,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+TOW,1.55,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M2,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+PKP,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+KORD,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+2A42,0.48,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+9K-113,1.63,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+VOG-30,0.48,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+NSVT,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330.lua"
+2A42,0.48,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+9K-113,1.63,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+VOG-30,0.48,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+NSVT,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/GAZ2330/GAZ2330RCWS.lua"
+M2 Cannon,0.97,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+PKP,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+KORD,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+KORD,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+TOW,1.55,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M6 Cannon,0.56,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M1919,0.23,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M2,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M2,0.29,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/Manulistan/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Artillery/Artillery.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Artillery/Artillery.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Manulistan/Cold War/Artillery/Artillery/Artillery.lua
+S-68 57mm Cannon,0.78,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/SPAA/ZSU-57-2/ZSU-57-2.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+2A46M-4,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+LP-83,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+NSVT,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/T80.lua
+LP-83,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-80/Object_292.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+2A46M-4,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+LP-83,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+NSVT,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-84/T84.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-62/T-62.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-62/T-62.lua
+DShK,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-62/T-62.lua
+D-10T,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A14 Quad,0.4,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A46M,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-90/T90.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-90/T90.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-90/T90.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-90/T90.lua
+NSVT,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-90/T90.lua
+2A21,1.41,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+2A26,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+NSVT,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+3M7 ATGM,2.13,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+2A28,0.95,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-64/T64.lua
+2A46M,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/T-72/T72.lua
+2A83,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/Object 195/Object 195.lua
+2A42,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/MBT/Object 195/Object 195.lua
+Ch-51M,0.78,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+DShK,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/ASU/ASU-57.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/IT-1/T-62.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/IT-1/T-62.lua
+DShK,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/Tank destroyers/IT-1/T-62.lua
+M242 Bushmaster,0.42,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+M242-M3	Bushmaster,0.42,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+ZTM-1,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+ADATS,1.47,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+M240B,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/Bradley/Bradley.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+M101A1,1.3,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/mt_lb/mtlb.lua
+KPVT,0.31,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+ZTM-1,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+KBA-117,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+RK-2S,1.58,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+Torpedo Tube(AIMING ONLY),2.4,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BTR/BTR-80.lua
+2A28,0.95,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+2A42,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+2A42,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+AG-30,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+9M14,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-113,1.63,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-133,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/BMP.lua
+2A28,0.95,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/PBV501.lua
+2A42,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/PBV501.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/PBV501.lua
+9M14,1.52,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/PBV501.lua
+9K-113,1.63,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/bmp/PBV501.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+KORD,0.29,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+M101A1,1.3,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/GAZ-71/GAZ-71.lua
+2A42,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+2A70,1.25,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+2A72,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+PKT,0.23,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+RPK-74M,0.22,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+AGS-17,0.48,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+9K-113,1.63,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+9K-133,1.82,3148143301/TABS/vehicles/Manulistan/Cold War/Tanks/IFV/BMD/BMD3-4.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+9K-133,1.63,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+ZU-23-2,0.4,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+SPG-9,0.95,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+DSHK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+Kord,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+VOG-30,0.48,3148143301/TABS/vehicles/Alashya/Cold War/Artillery/Weapons.lua
+25mm 2M-3 Twin Mounting,0.42,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Trucks/IFA W50/2M-3.lua"
+2A28,0.95,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Bumpvee.lua"
+2A42,0.48,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Bumpvee.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Bumpvee.lua"
+9M14,1.52,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Bumpvee.lua"
+9K-113,1.63,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Bumpvee.lua"
+m168,0.37,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+TOW,1.55,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+M240B,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+M240B,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+M2,0.29,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+M73,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+M10-8 Flamethrower,1.4,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/M113(AS).lua"
+2A28,0.95,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+ZIS-S-53,1.08,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+14.5mm KPVT,0.31,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+PKMT,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+DShK,0.29,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+Flamethrower,0.95,"3148143301/TABS/vehicles/Alashya/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/BRDM/brdm AS.lua"
+S-68 57mm Cannon,0.78,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/SPAA/ZSU-57-2(AS).lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+14.5mm KPVT,0.31,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+PKMT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-34 Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+D-10T,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+D-25T,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/T-34/T-44 Series.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+MG42,0.24,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+MG34,0.24,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+DT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Medium Tanks/Panzer IV/Alashyan Panzer IV.lua
+U-5TS,1.41,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-62/T-62.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-62/T-62.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-62/T-62.lua
+D-10T,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2SM,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+KEM-1,1.8,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A46M,1.52,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+2A42,0.48,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+2A42,0.48,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+2A42,0.48,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+PKMT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/T-72/T72.lua
+M68A1,1.3,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+M256,1.47,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+M256,1.47,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+M240B,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+M240B,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+M2,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+2A46M,1.52,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+NSVT,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/MBT/Abrams(AS)/M1 Abrams(AS).lua
+D-25T,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+D-25T,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+D-25T Twin,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+D-10T,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+S-34,1.25,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+D-5T,1.08,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+DT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+DShKM,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Heavy Tanks & Super Heavy Tanks/IS-3/IS-3 (AS).lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/mt_lb/mtlbas.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/mt_lb/mtlbas.lua
+M101A1,1.3,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/mt_lb/mtlbas.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/mt_lb/mtlbas.lua
+2A28,0.95,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+2A42,0.48,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+Shanat-Burj ZPU-2 Nizam,0.31,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+RPK,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+9M14,1.52,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+UB-32 Rocket Pod,0.78,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+Double UB-32 Rocket Pod,0.78,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+9K-113,1.63,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/IFV/bmp/BMP.lua
+D-56T,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+D-56TM,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+D-56TS,0.99,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+SGMT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+DShK,0.29,3148143301/TABS/vehicles/Alashya/Cold War/Tanks/Light Tanks/PT-76/PT-76.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/Finland/ww2/artillery-static guns/bofors 40mm/Bofors 40mm.lua
+75 Psv.K/40,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+MG42,0.24,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+MG34,0.24,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+DT,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/Panzer 4/PZ 4 FIN.lua
+85 Psv.K/44,1.08,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+D-5T,1.08,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+76 Psv.K/F-34,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+76 Psv.K/F-34,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+L-11,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+DT,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+122mm M-30 Howitzer,1.49,3148143301/TABS/vehicles/Finland/ww2/tanks/medium tanks/T-34/T-34 Series FIN.lua
+3.7cm KwK36,0.56,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+75 Psv.K/40,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+Flamethrower,0.3,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+MG42,0.24,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+MG34,0.24,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Finland/ww2/tanks/tank destroyers/stug/Stug III Series FIN.lua
+M-10T,1.82,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+F-30,1.08,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+76 Psv.K/34,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+76 Psv.K/39,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+D-25T,1.49,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+S-34,1.25,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+ZIS-6,1.33,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+D-5T,1.08,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+DT,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Finland/ww2/tanks/heavy tanks/KV Series/KV series FIN.lua
+B-3(5K),0.56,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+45 Psv.K/32,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+45 Psv.K/34,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+45 Psv.K/38,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+45 Psv.K/38,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+37mm Psv.K/36,0.56,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+KT-28,0.99,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+37 Psv.K/18,0.56,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+7.62mm M/09-31,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+Suomi M/31,0.25,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+KS-25 Flamethrower,0.59,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/T-26 Series/T-26 Series.lua
+45 Psv.K/32,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+45 Psv.K/38,0.65,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+TT-250 Tank Torpedo,2.4,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+114 Psv.H/18,1.4,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+DT,0.23,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/ww2/tanks/light tanks/BT Series/BT Series(FIN).lua
+M2,0.29,3148143301/TABS/vehicles/Finland/cold war/Artillery/Weapons FIN.lua
+PSTOHJ82,1.47,3148143301/TABS/vehicles/Finland/cold war/Artillery/Weapons FIN.lua
+95 S 58,1.19,3148143301/TABS/vehicles/Finland/cold war/Artillery/Weapons FIN.lua
+Panssarintorjuntaohjusjarjestelma 83M,1.82,3148143301/TABS/vehicles/Finland/cold war/Artillery/Weapons FIN.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+2x 35mm Oerlikon KDA,0.53,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+Bofors 40mm L60,0.59,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+S-68 57mm Twin-barrel,0.78,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+D-10T 100mm Cannon,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+SGMT 7.62mm,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+SGMT 7.62mm x2,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/Itpsv 90/T-54 Series [Serb].lua
+S-68 57mm Cannon,0.78,3148143301/TABS/vehicles/Finland/cold war/tanks/SPAA/ItPsv 57-2/ItPsv 57-2.lua
+testcannon,1.3,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+2x 35mm Oerlikon KDA,0.53,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+FN MAG,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+M2,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/Leopard 2/Leopard 2 FIN.lua
+D-10T,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+D-10T,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+PKT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+SGMT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+SGMT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+DShK,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-54 55/T-55m.lua
+2A46,1.52,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-72/T72 (FIN).lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-72/T72 (FIN).lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-72/T72 (FIN).lua
+PKT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-72/T72 (FIN).lua
+NSVT,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/MBT/T-72/T72 (FIN).lua
+2A28,0.95,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+2A42,0.48,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+2A42,0.48,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+PKT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+PKT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+AG-30,0.48,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+9M14,1.52,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+9K-113,1.63,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+9K-133,1.82,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/BMP/BMP FIN.lua
+VT1,1.96,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/Patria vehicles/Patria series.lua
+7.62mm PKT,0.23,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/Patria vehicles/Patria series.lua
+M2,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/Patria vehicles/Patria series.lua
+12.7mm ItKK 96,0.29,3148143301/TABS/vehicles/Finland/cold war/tanks/IFV/Patria vehicles/Patria series.lua
+L7A3,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+L7A3,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+L7A3,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+L7A3,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 1/leopard 1DK.lua
+testcannon,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+M2,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/MBT/Leopard 2/Leopard 2DK.lua
+TOW,1.55,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/APC/M113 DK/M113dk.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/APC/M113 DK/M113dk.lua
+M2,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/APC/M113 DK/M113dk.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+35mm Bushmaster III,0.53,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+MK44 Bushmaster II,0.48,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+50mm XM913,0.7,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+Cockerill CV HP,1.3,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+120mm CTG,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+Twin 12cm Granatkastar,1.47,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+RBS-56 BILL-2,1.8,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+AKERON,1.58,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+MG3 7.62mm,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+7.62mm PKT,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+M2,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+Ksp 88,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/IFV/CV90/cv90.lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+M1919,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+FN M3 .50,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M41DK/M41DK.lua
+M6 Cannon,0.97,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M24DK/M24DK.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M24DK/M24DK.lua
+M1919,0.23,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M24DK/M24DK.lua
+M2,0.29,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M24DK/M24DK.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Denmark/Cold War/Tanks/Light Tanks/M24DK/M24DK.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/Lockelle/Cold War/Artillery/Bofors 40mm.lua
+m168,0.37,"3148143301/TABS/vehicles/Lockelle/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+TOW,1.55,"3148143301/TABS/vehicles/Lockelle/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/Lockelle/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/Lockelle/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M2,0.29,"3148143301/TABS/vehicles/Lockelle/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+D-10T,1.25,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-54 55/T-54 55.lua
+2A46M,1.52,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/T-72/T72.lua
+Bofors 105mm L/62,1.3,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/Strv 103/strv103.lua
+20mm Akan m/45B,0.37,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/Strv 103/strv103.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/Strv 103/strv103.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/Strv 103/strv103.lua
+M2,0.29,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/MBT/Strv 103/strv103.lua
+m168,0.37,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+TOW,1.55,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M73,0.23,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M10-8 Flamethrower,1.4,3148143301/TABS/vehicles/Lockelle/Cold War/Tanks/IFV/M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Artillery/Weapons SWE.lua
+Pansarvarnspjas 1110,1.14,3148143301/TABS/vehicles/Sweden/Cold War/Artillery/Weapons SWE.lua
+Inskjutningsgevar 5110,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Artillery/Weapons SWE.lua
+81mm Typ3Z 8Dla,1.04,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+ksp m/39,0.23,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+ZSU-23-2,0.4,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+PKT,0.23,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+M101A1,1.3,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+BM-21 Grad,1.49,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Landsverk Unimog.lua"
+Oerlikon Typ 3Z 8Dla,1.04,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Cars/Landsverk unimog/Landsverk Unimog.lua"
+M40A1 Recoilles Rifle,1.32,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Cars/Landsverk unimog/Landsverk Unimog.lua"
+M8C Spotting Rifle,0.29,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Cars/Landsverk unimog/Landsverk Unimog.lua"
+Ksp m/39,0.24,"3148143301/TABS/vehicles/Sweden/Cold War/Cars, Trucks, Halftracks/Cars/Landsverk unimog/Landsverk Unimog.lua"
+81mm Typ3Z 8Dla,1.04,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+ksp m/39,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+PKT,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+M101A1,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/Landsverk Unimog.lua
+Kan m/60,1.85,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPG's/Bkan 1/bkan1.lua
+20mm Akan m/45B,0.37,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPG's/Bkan 1/bkan1.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPG's/Bkan 1/bkan1.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPG's/Bkan 1/bkan1.lua
+40mm Lvakan m/48,0.59,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPAA/Veak 40/veak40.lua
+20mm Akan m/45B,0.37,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPAA/Veak 40/veak40.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPAA/Veak 40/veak40.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/SPAA/Veak 40/veak40.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+M1919,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+Tulip,1.82,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Medium Tanks/M4 Sherman/Sherman Series (SE).lua
+L7A3,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+L7A3,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+L7A3,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+L7A3,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Leopard 1/leopard 1NO.lua
+Bofors 105mm L7,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Bofors 105mm L7,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Bofors 105mm L7,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Bofors 105mm L7,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+84mm Kan,1.07,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Ksp m/39,0.24,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Ksp m/39,0.24,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv Centurion/Strv Centurion Series.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Ksp 94,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Ksp 94,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+M2,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 122/Strv Lropard 2.lua
+Bofors 105mm L/62,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 103/strv103.lua
+Bofors 105mm L/62,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 103/strv103.lua
+20mm Akan m/45B,0.37,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 103/strv103.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 103/strv103.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/MBT/Strv 103/strv103.lua
+2A28,0.95,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-501/PBV501.lua
+2A42,0.48,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-501/PBV501.lua
+PKT,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-501/PBV501.lua
+9M14,1.52,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-501/PBV501.lua
+9K-113,1.63,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-501/PBV501.lua
+RBS-56 BILL-2,1.8,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+ksp m/39,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+PKT,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+M101A1,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/pbv-401/PBV401.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+35mm Bushmaster III,0.53,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+MK44 Bushmaster II,0.48,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+50mm XM913,0.7,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+Cockerill CV HP,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+120mm CTG,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+Twin 12cm Granatkastar,1.47,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+RBS-56 BILL-2,1.8,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+AKERON,1.58,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+MG3 7.62mm,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+7.62mm PKT,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+M2,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+Ksp 88,0.29,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/IFV/CV90's/cv90.lua
+Bofors 9cm L/54,1.14,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+RH 105-20,1.3,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+ksp m/39B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+ksp m/39B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+ksp m/39B,0.24,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+ksp m/39B,0.24,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/Cold War/Tanks/Light Tanks/IKV-91/Ikv-91.lua
+40mm Lvakan m/48,0.59,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/40mm-L70.lua
+20mm Akan m/45B,0.37,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/40mm-L70.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/40mm-L70.lua
+KSP 58B,0.22,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/40mm-L70.lua
+M2,0.29,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/40mm-L70.lua
+20mm akan m/40,0.37,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/AA Guns/20mm Akan m40/20mm akan m40.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/AA Guns/40mm Bofors/Bofors 40mm.lua
+Bofors 37mm pvkan m/38,0.56,3148143301/TABS/vehicles/Sweden/WW2/Artillery-static guns/AT Guns/Bofors 37mm/bofors37mm.lua
+37mm Bofors m/38,0.56,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+75mm m/02,0.97,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+75mm kan m/41,0.97,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+10.5cm kan m/44 sav,1.3,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+10.5cm kan m/44 sav,1.3,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+Fsthaub m/02,1.8,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+120mm automatkanon,1.47,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+Ksp m/39,0.24,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+Ksp m/36,0.24,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+Twin Ksp m/36,0.24,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Light Tanks/strv m41/strv m41.lua
+Fsthaub m/02,1.8,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Assault Tanks & SPG's/SPJ fm43-44/strv m41.lua
+120mm automatkanon,1.47,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Assault Tanks & SPG's/SPJ fm43-44/strv m41.lua
+Kulspruta m/39,0.24,3148143301/TABS/vehicles/Sweden/WW2/Tanks/Assault Tanks & SPG's/SPJ fm43-44/strv m41.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+M1919,0.23,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+Bazooka,0.81,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Japan/WW2/Artillery/Weapons.lua
+8.8cm KwK 36,1.12,3148143301/TABS/vehicles/Japan/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Heavy Tank No.6/Heavy Tank No.6.lua
+MG42,0.24,3148143301/TABS/vehicles/Japan/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Heavy Tank No.6/Heavy Tank No.6.lua
+MG34,0.24,3148143301/TABS/vehicles/Japan/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Heavy Tank No.6/Heavy Tank No.6.lua
+BM-13 katyusha,1.6,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+BM-30 Smerch,2.4,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+9K-133,1.63,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+9K-111,1.47,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+SPG-9,0.95,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+DSHK,0.29,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+Kord,0.29,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+VOG-30,0.48,3148143301/TABS/vehicles/Germany/Cold War/Artillery/Weapons GER.lua
+14.5mm KPVT,0.31,"3148143301/TABS/vehicles/Germany/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Exports/BRDM/brdm (EG).lua"
+PKT,0.23,"3148143301/TABS/vehicles/Germany/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Exports/BRDM/brdm (EG).lua"
+DShK,0.29,"3148143301/TABS/vehicles/Germany/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Exports/BRDM/brdm (EG).lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/Germany/Cold War/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Exports/BRDM/brdm (EG).lua"
+S-68 57mm Cannon,0.78,3148143301/TABS/vehicles/Germany/Cold War/Tanks/SPAA/ZSU-57-2/ZSU-57-2 (EG).lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+D-5T,1.08,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+D-10T,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+F-34,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+F-34,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+L-11,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+DT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+DShK,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Medium Tanks/Exports/T-34/T-34 series (EG).lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 1/leopard 1.lua
+testcannon,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/44,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/55A1,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+Rh-120 L/55,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+M2,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Leopard 2/Leopard 2.lua
+M41 Cannon,1.14,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+L7A3,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+M73,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+M2,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/KPz M47-48.lua
+M41 Cannon,1.14,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M68,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M68A1,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M256,1.47,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M1919,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M73,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M2,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+M85,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/M48/kpz m48.lua
+D-10TG,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+D-10T,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+SGMT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+SGMT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+DShK,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55.lua
+D-10TG,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+D-10T,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+SGMT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+SGMT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+DShK,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-54 55/T-54 55-ESS.lua
+2A46,1.52,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-72/T72.lua
+2A46M-1,1.52,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-72/T72.lua
+2A46M-5,1.52,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-72/T72.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-72/T72.lua
+NSVT,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/MBT/Exports/T-72/T72.lua
+90mm BK 90,1.14,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JpzHS30.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JpzHS30.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JpzHS30.lua
+90mm BK 90,1.14,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JPz HS-30.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JPz HS-30.lua
+MG3A1,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Tank destroyers/Kjpz/JPz HS-30.lua
+Mk 20 Rh-202 Cannon,0.37,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+Mk 20 Rh-202 Cannon,0.37,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+Bofors L/70 Mk.1,0.78,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+Bofors L/70 Mk.1,0.78,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+105mm CN105-57,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+FN MAG 60-40,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+MG3A1 7.62mm,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+TOW Launcher,1.82,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+MILAN Launcher,1.28,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Marder/Marder.lua
+Oerlikon Typ 3Z 8Dla,1.04,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/HS-30/HS-30.lua
+L/86 HS.820 Cannon,0.37,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/HS-30/HS-30.lua
+M40A1 Recoilles Rifle,1.32,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/HS-30/HS-30.lua
+M8C Spotting Rifle,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/HS-30/HS-30.lua
+ZSU-23-2,0.4,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/mt-lb/mtlb-EG.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/mt-lb/mtlb-EG.lua
+M101A1,1.3,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/mt-lb/mtlb-EG.lua
+BM-21 Grad,1.49,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/mt-lb/mtlb-EG.lua
+2A28,0.95,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+2A42,0.48,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+2A42,0.48,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+AG-30,0.48,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+9M14,1.52,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+9K-113,1.63,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+9K-133,1.82,3148143301/TABS/vehicles/Germany/Cold War/Tanks/IFV/Exports/bmp/Spz bmp.lua
+D-56T,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+D-56TM,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+D-56TS,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+SGMT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+PKT,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/PT-76/PT-76.lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+155mm M45 Cannon,1.85,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+M1919,0.23,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Germany/Cold War/Tanks/Light Tanks/Exports/M41/lekpz M41 .lua
+7.5/L46,0.97,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+Flak 8.8,1.12,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+8cm Granatwerfer 34,1.03,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Artillery/Weapons.lua
+MG34,0.24,"3148143301/TABS/vehicles/Germany/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Sd.Kfz.251/sd.kfz.251.lua"
+MG42,0.24,"3148143301/TABS/vehicles/Germany/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Sd.Kfz.251/sd.kfz.251.lua"
+7.5/L46,0.97,"3148143301/TABS/vehicles/Germany/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Sd.Kfz.251/sd.kfz.251.lua"
+L/45,0.56,"3148143301/TABS/vehicles/Germany/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Sd.Kfz.251/sd.kfz.251.lua"
+20mm flak 38 cannon,0.37,"3148143301/TABS/vehicles/Germany/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Sd.Kfz.251/sd.kfz.251.lua"
+8cm Granatwurfer 34,1.03,3148143301/TABS/vehicles/Germany/WW2/Artillery/Artillery/Mortars.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Artillery/emplacement Weapons/GermanMGs.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Artillery/emplacement Weapons/GermanMGs.lua
+3.7cm Fla.K 43 cannon,0.56,3148143301/TABS/vehicles/Germany/WW2/Artillery/AA Guns/3.7cm Flak 43/Flak 43.lua
+20mm flak 38 cannon,0.37,3148143301/TABS/vehicles/Germany/WW2/Artillery/AA Guns/2cm Flak 38/Flak 38.lua
+Quad 2.cm Fla.K 38 cannon,0.37,3148143301/TABS/vehicles/Germany/WW2/Artillery/AA Guns/2cm Flakveirling 38/Flak 38.lua
+15cm SFH. 18,1.8,3148143301/TABS/vehicles/Germany/WW2/Artillery/Artillery/15cm SFH 18/15cm SFH 18.lua
+7.5-cm l.Geb.I.G. 18,0.97,3148143301/TABS/vehicles/Germany/WW2/Artillery/AT Guns/Le.IG 18/Le.IG 18.lua
+7.5/L46,0.97,3148143301/TABS/vehicles/Germany/WW2/Artillery/AT Guns/7.5cm Pak 40/Pak40.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Artillery/AT Guns/5cm Pak 38/5cm PaK38.lua
+L/45,0.56,3148143301/TABS/vehicles/Germany/WW2/Artillery/AT Guns/3.7cm Pak 36/Pak36.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panther/Panther Series.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panther/Panther Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panther/Panther Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panther/Panther Series.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+3.7cm Fla.K 43 cannon,0.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+Quad 2.cm Fla.K 38 cannon,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer IV/Panzer IV Series.lua
+3.7cm KwK36,0.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+Flamethrower,0.3,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Medium Tanks/Panzer III/Panzer III Series.lua
+12.8cm KwK 44,1.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Maus/Maus.lua
+KwK 44 L/36.5,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Maus/Maus.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Maus/Maus.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Maus/Maus.lua
+12.8cm KwK 44,1.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/VK 100.01/vk100.lua
+KwK 44 L/36.5,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/VK 100.01/vk100.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/VK 100.01/vk100.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/VK 100.01/vk100.lua
+8.8cm KwK 36,1.12,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger I/Tiger I.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger I/Tiger I.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger I/Tiger I.lua
+8.8cm KwK 43,1.12,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger II/Tiger II.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger II/Tiger II.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger II/Tiger II.lua
+8.8cm KwK 36,1.12,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger P & VK 45.01/Tiger P.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger P & VK 45.01/Tiger P.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Tiger P & VK 45.01/Tiger P.lua
+28 cm SK C/34,2.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Prototype/Ratte/Ratte.lua
+12.8cm KwK 44,1.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Prototype/Ratte/Ratte.lua
+Flak 30,0.48,3148143301/TABS/vehicles/Germany/WW2/Tanks/Prototype/Ratte/Ratte.lua
+ZIS-S-53,1.08,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+D-5T,1.08,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+F-34,0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+ZIS-4M,0.78,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+ZIS-4,0.78,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+DT,0.23,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/T-34 R Series/T-34 Series.lua
+M-10T,1.82,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+F-30,1.08,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+L-11,0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+ZIS-5,0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+DT,0.23,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+DShK,0.29,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/KW Series/KW Series.lua
+4.0 cm Pak 171 (e),0.59,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+Kampfwagen-Maschinengewehr 341(e),0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+Schweres Maschinengewehr 230(e),0.23,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+7.62 cm Infanteriegeschütz (e),0.99,3148143301/TABS/vehicles/Germany/WW2/Tanks/Captured tanks/A12 Matilda II/A12 Matilda German.lua
+10.5cm K.18,1.3,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/Dicker Max/Dicker Max.lua
+38cm RW61,2.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/SturmTiger/SturmTiger.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/SturmTiger/SturmTiger.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/SturmTiger/SturmTiger.lua
+60cm Karl Gerät Mortar,2.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/Karl Gerat/Karl Gerat.lua
+54cm Karl Gerät Mortar,2.4,3148143301/TABS/vehicles/Germany/WW2/Tanks/Assault tanks & SPGs/Karl Gerat/Karl Gerat.lua
+7.5cm Pak 39 L/48,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer 38t/Hetzer.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer 38t/Hetzer.lua
+7.5/L46,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Marder 3/Marder3h.lua
+MG37,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Marder 3/Marder3h.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer IV/Jagdpanzer 4.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer IV/Jagdpanzer 4.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer IV/Jagdpanzer 4.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer IV/Jagdpanzer 4.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanzer IV/Jagdpanzer 4.lua
+12.8cm KwK 44,1.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdtiger/Jagdtiger.lua
+KwK 44 L/36.5,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdtiger/Jagdtiger.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdtiger/Jagdtiger.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdtiger/Jagdtiger.lua
+3.7cm KwK36,0.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+7.5cm KwK40 L43,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+7.5cm KwK40 L48,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+5cm KwK L/42,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+7.5cm KwK 37,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+Flamethrower,0.3,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+7.5cm KwK42,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Stug/Stug III Series.lua
+8.8cm KwK 43,1.12,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanther/Jagdpanther.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanther/Jagdpanther.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Jagdpanther/Jagdpanther.lua
+8.8cm KwK 43,1.12,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Ferdinand - Elefant/Ferdinand - Elefant.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Ferdinand - Elefant/Ferdinand - Elefant.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Tank destroyers/Ferdinand - Elefant/Ferdinand - Elefant.lua
+4.7cm PaK(t) (Sfl.),0.67,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer I/Panzer I Series.lua
+2.cm KwK.30 L/55,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer I/Panzer I Series.lua
+Dual M.G.13,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer I/Panzer I Series.lua
+Dual M.G.13k,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer I/Panzer I Series.lua
+5cm Kwk.39 L/60,0.7,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/puma/sd.kfz.234 Puma.lua
+MG42,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/puma/sd.kfz.234 Puma.lua
+7.5/L46,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/puma/sd.kfz.234 Puma.lua
+37mm Kwk.38 T,0.56,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer 38/Panzer 38 (t) Series.lua
+15cm sIG33/1 L/12,1.8,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer 38/Panzer 38 (t) Series.lua
+MG37,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer 38/Panzer 38 (t) Series.lua
+2.cm KwK.30 L/55,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+2.cm KwK.30 L/55,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+20mm flak 38 cannon,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+2.cm KwK.38 L/55,0.37,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+MG34,0.24,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+7.5/L46,0.97,3148143301/TABS/vehicles/Germany/WW2/Tanks/Light Tanks/Panzer II/Panzer II Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+Bazooka,0.81,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+T27 Rocket Launcher,1.4,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/WW2/Artillery/Weapons.lua
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/t16 carrier/t16.lua"
+Bren Gun,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/t16 carrier/t16.lua"
+M3 Cannon,0.97,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+M1 Cannon,0.99,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+M3 Cannon,1.14,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+M4 Howitzer,1.3,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+Bazooka,0.81,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+T27 Rocket Launcher,1.4,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/GMC CCKW/DUKW.lua"
+7.5/L46,0.97,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Captured/251 Mit Calliope.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Captured/251 Mit Calliope.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Captured/251 Mit Calliope.lua"
+T34 Calliope,1.4,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Captured/251 Mit Calliope.lua"
+T40/M17 Whiz-Bang,2.13,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/Captured/251 Mit Calliope.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/M3 Halftrack/MGMC.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/M3 Halftrack/MGMC.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/M3 Halftrack/MGMC.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Halftracks/M3 Halftrack/MGMC.lua"
+M2 Cannon,0.97,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M6 Cannon,0.56,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M2,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+M2,0.29,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/M8 Greyhound/M8 Greyhound.lua"
+57mm M1 Cannon,0.78,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2 UK.lua"
+M6 Cannon,0.56,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2 UK.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2 UK.lua"
+57mm M1 Cannon,0.78,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2.lua"
+M6 Cannon,0.56,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2.lua"
+M1919,0.23,"3148143301/TABS/vehicles/United States/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T18E2 Boarhound/T18E2.lua"
+M101A1,1.3,3148143301/TABS/vehicles/United States/WW2/Artillery/Artillery/M101 Howitzer/M101 Howitzer.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Artillery/AT Guns/37mm M3/37mm M3.lua
+mkiiicannon,0.78,3148143301/TABS/vehicles/United States/WW2/Artillery/AT Guns/57mm M1/57mm M1.lua
+T15E1 Cannon,1.14,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+M2,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M26 Pershing/Pershing Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M7 Cannon,0.99,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+T34 Calliope,1.4,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+T40/M17 Whiz-Bang,2.13,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M101A1,1.3,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+T5E1 Cannon,1.3,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/T28-95/T28.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/T28-95/T28.lua
+M2,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/T28-95/T28.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/M6/M6A1.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/M6/M6A1.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/M6/M6A1.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/M6/M6A1.lua
+3.in Gun M7,0.99,3148143301/TABS/vehicles/United States/WW2/Tanks/Tank destroyers/T55 GMC/T55 GMC.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Tank destroyers/T55 GMC/T55 GMC.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Greyhound/Greyhound.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Greyhound/Greyhound.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Greyhound/Greyhound.lua
+M6 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+M6 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+M2,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Chaffee/Chaffee.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+Twin M1919s,0.23,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+M2,0.29,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/WW2/Tanks/Light Tanks/Stuart/Stuart Series.lua
+NAVY EMG,2.4,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+CKEM,2.4,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+CKEM,2.4,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+GAU-20,0.29,3148143301/TABS/vehicles/United States/Future/Tanks/Prototype_MBT/Abrams XV/AbramsXV.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+12.7 mm M8C Spotting Rifle,0.29,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+7.62 mm M134 Minigun,0.23,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+7.62 mm M60 Machine Gun,0.23,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+M220 TOW Launcher,1.82,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+M220 TOW Launcher,1.82,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+106 mm M40 Recoilless Rifle,1.3,3148143301/TABS/vehicles/United States/Cold war/Artillery/Weapons.lua
+m168,0.37,"3148143301/TABS/vehicles/United States/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+TOW,1.55,"3148143301/TABS/vehicles/United States/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/United States/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M240B,0.23,"3148143301/TABS/vehicles/United States/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+M2,0.29,"3148143301/TABS/vehicles/United States/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/Humvee/HMMWV.lua"
+T15E1 Cannon,1.14,3148143301/TABS/vehicles/United States/Cold war/Tanks/Medium Tanks/M46 Patton/M46 Series.lua
+M3A1 Cannon,1.14,3148143301/TABS/vehicles/United States/Cold war/Tanks/Medium Tanks/M46 Patton/M46 Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/Medium Tanks/M46 Patton/M46 Series.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/Medium Tanks/M46 Patton/M46 Series.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/United States/Cold war/Tanks/Medium Tanks/M46 Patton/M46 Series.lua
+M68A1,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M256,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M256,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/M1 Abrams.lua
+M68A1,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M256,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M256,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M1 Abrams/HSTV-L.lua
+M41 Cannon,1.14,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M68,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M68,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M68,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M68,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M162,1.82,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+165mm M135,1.96,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M73,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M240,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M85,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/Cold war/Tanks/MBT/M48 & M60/M48-M60 Series.lua
+M54 90mm Cannon,1.14,3148143301/TABS/vehicles/United States/Cold war/Tanks/Tank destroyers/M50 Ontos/M56.lua
+M54 90mm Cannon,1.14,3148143301/TABS/vehicles/United States/Cold war/Tanks/Tank destroyers/M56 Scorpion/M56.lua
+m168,0.37,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+TOW,1.55,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M73,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M10-8 Flamethrower,1.4,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+M68A1,1.3,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+Mk. 44 Bushmaster II,0.42,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+M2,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Stryker/Stryker.lua
+M242 Bushmaster,0.42,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+M242-M3	Bushmaster,0.42,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+TOW,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+ADATS,1.47,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+M240B,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/IFV/Bradley/Bradley.lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+M32 Cannon,0.99,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+155mm M45 Cannon,1.85,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+M1919,0.23,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/United States/Cold war/Tanks/Light Tanks/M41 Bulldog/M41.lua
+105mm L7A1,1.3,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+OQF 20-pounder,1.07,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+QF L4A1 Cannon,2.16,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+Polsten 20mm,0.37,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+L3A1,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+L3A1,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion Series.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+40mm L/70B,0.59,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+35mm Bushmaster III,0.53,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+MK44 Bushmaster II,0.48,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+50mm XM913,0.7,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+Cockerill CV HP,1.3,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+120mm CTG,1.47,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+Twin 12cm Granatkastar,1.47,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+RBS-56 BILL-2,1.8,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+AKERON,1.58,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+MG3 7.62mm,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+7.62mm M/62,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+ksp m/39c,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+KSP 58B,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+7.62mm PKT,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+M2,0.29,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+Ksp 88,0.29,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Centurion/Centurion.lua
+M68A1,1.3,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+M256,1.47,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+M256,1.47,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+M240B,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+M240B,0.23,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+M2,0.29,3148143301/TABS/vehicles/Commonwealth/Cold War/Tanks/MBT/Abrams AU/M1 Abrams AU.lua
+Bren Gun,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/Universal Carrier/Universal Carrier.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Tractors/Universal Carrier/Universal Carrier.lua"
+Bren Gun,0.24,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Trucks/Leyland/hippo.lua"
+M6 Cannon,0.56,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+M2 Cannon,0.97,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+M1919,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+M1919,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+M1919,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+M2,0.29,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+75mm MK.V Cannon,0.97,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+Besa,0.24,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/T17E1 Staghound/T17E1 Series.lua"
+OQF 2 Pounder,0.59,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/Daimler Cars/Daimler Cars.lua"
+Besa,0.24,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/Daimler Cars/Daimler Cars.lua"
+QF 3-inch Howitzer,0.99,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/Daimler Cars/Daimler Cars.lua"
+OQF 2-Pdr MK.IX,0.59,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+Besa,0.24,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+Vickers Watercooled .303,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+Flamethrower,1.4,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+QF 3-Inch Howitzer,0.99,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+OQF 6-Pdr MK.V,0.78,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+75mm MK.V Cannon,0.97,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+M1919,0.23,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+20mm Oerlikon Mk.II,0.37,"3148143301/TABS/vehicles/Commonwealth/WW2/Cars, Trucks, Tractors & Halftracks/Cars/Armoured Cars/AEC Armoured Car/AEC Armoured Cars.lua"
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/emplacement Weapons/Bren Gun/Bren.lua
+Vickers .50 Mk.II,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/emplacement Weapons/Bren Gun/Bren.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/emplacement Weapons/VickersMG/VickersMGs.lua
+Vickers .50 Mk.II,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/emplacement Weapons/VickersMG/VickersMGs.lua
+Vickers Gas-Operated No.1 Mk.I,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AA Guns/Vickers K/Vickers K.lua
+Twin Vickers Gas-Operated No.1 Mk.I,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AA Guns/Vickers K/Vickers K.lua
+OQF 2-pounder Mk.X,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AT Guns/2pdr/2pdr.lua
+OQF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AT Guns/17pdr/17pdr.lua
+OQF 6-pounder 7 cwt Mk.II L/43,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AT Guns/6pdr/6pdr.lua
+OQF 6-pounder 7 cwt Mk.IV L/50,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Artillery/AT Guns/6pdr/6pdr.lua
+6pdr OQF MK.III Cannon,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+75mm OQF MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+QF 95mm Howitzer,1.19,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+Tulip,1.82,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Cromwell/Cromwell Series.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/A13/A13 Cruiser.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/A13/A13 Cruiser.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/A13/A13 Cruiser.lua
+QF 3-Inch Howitzer,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/A13/A13 Cruiser.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+Tulip,1.82,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M4 Sherman/Sherman Series.lua
+M2 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M101A1,1.3,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/M3 Lee/M3 Lee.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+Wasp Mk.IIC,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+OQF 6-Pdr MK.III,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+OQF 6-Pdr MK.V,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+75mm MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Ram/Ram Tanks.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+OQF 2-Pdr MK.IX,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+OQF 2-Pdr MK.X,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+Hedgehog Mortar Thrower,2.16,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+QF 3-Inch Howitzer,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+OQF 6-Pdr MK.III,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+OQF 6-Pdr MK.V,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+75mm MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Medium Tanks/Valentine Tanks/Valentine Tanks.lua
+QF 2-pounder Cannon,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+6pdr OQF MK.V Cannon,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+75mm OQF MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+OQF 3-inch Howitzer Mk I,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+QF 95mm Howitzer,1.19,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+Petard Mortar,2.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/Churchill/Churchill Series.lua
+QF 2-pounder Cannon,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+6pdr OQF MK.V Cannon,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+75mm OQF MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+OQF 3-inch Howitzer Mk I,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+QF 95mm Howitzer,1.19,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+Petard Mortar,2.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A43 Black Prince/Black Prince.lua
+OQF 2 Pounder,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+"Projector, Hedgehog, (Aust), No.1, Mk.1",2.16,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+QF 3-inch Howitzer,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A12 Matilda II/A12 Matilda.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A11 Matilda I/A11 Matilda.lua
+Vickers .50 Mk.II,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Heavy Tanks & Super Heavy Tanks/A11 Matilda I/A11 Matilda.lua
+M6 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+M6 Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+M2,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Chaffee/Chaffee.lua
+M2,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M5 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M6 Cannon,0.56,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M1919,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+Twin M1919s,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+M2,0.29,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Land Lease/Stuart/Stuart Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Assault tanks & SPGs/A33 Commodore/A33 Commodore.lua
+OQF 6-Pdr MK.V,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Assault tanks & SPGs/A33 Commodore/A33 Commodore.lua
+QF 75mm MK.V Cannon,0.97,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Assault tanks & SPGs/A33 Commodore/A33 Commodore.lua
+Twin Vickers Gas-Operated No.1 Mk.I,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Assault tanks & SPGs/A33 Commodore/A33 Commodore.lua
+OQF 2 Pounder,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/A17 Tetrarch/Tetrarch.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/A17 Tetrarch/Tetrarch.lua
+QF 3-inch Howitzer,0.99,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/A17 Tetrarch/Tetrarch.lua
+OQF 2 Pounder,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+Besa,0.24,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+OQF MK.III Cannon,0.78,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+Vickers Watercooled .303,0.23,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+Bofors 40mm L/60,0.59,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+20mm Oerlikon Mk.II,0.37,3148143301/TABS/vehicles/Commonwealth/WW2/Tanks/Light Tanks/Crusader/Crusader Tanks.lua
+M3 Cannon,0.97,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M1 Cannon,0.99,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M3 Cannon,1.14,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M4 Howitzer,1.3,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M1919,0.23,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+Bazooka,0.81,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+T27 Rocket Launcher,1.4,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Israel/Cold war/Artillery/Weapons.lua
+M1919,0.23,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Halftracks/Zachlam/zachlam.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Halftracks/Zachlam/zachlam.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Halftracks/Zachlam/zachlam.lua"
+M2HB browning,0.29,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Halftracks/Zachlam/zachlam.lua"
+M2,0.29,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40IDF/btr-40idf.lua"
+FN Mag,0.23,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40IDF/btr-40idf.lua"
+M101A1,1.3,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40IDF/btr-40idf.lua"
+BM-21 Grad,1.49,"3148143301/TABS/vehicles/Israel/Cold war/Cars, Trucks, Tractors & Halftracks/Cars/Military Cars/btr40IDF/btr-40idf.lua"
+M41 Cannon,1.14,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M68,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M68,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M68,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M68,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M162,1.82,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+165mm M135,1.96,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M73,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M1919,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M240,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M2,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+M85,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+Rocket Launcher,1.4,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Magach/Magach.lua
+D-10T,1.25,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+M68,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+D-10T2S,1.25,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+M1919,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+M1919,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+Flamethrower,1.4,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Tiran 4-5/Tiran 4-5.lua
+105mm L7A1,1.3,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+OQF 20-pounder,1.07,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+QF L4A1 Cannon,2.16,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+Polsten 20mm,0.37,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+Besa,0.24,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+Besa,0.24,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+L3A1,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+FN MAG,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+L3A1,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot.lua
+OQF 20-pounder,1.07,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+QF 17-pounder,0.99,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+QF L4A1 Cannon,2.16,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+Polsten 20mm,0.37,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+Besa,0.24,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+L3A1,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+M2HB browning,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/MBT/Shot/Shot Series.lua
+m168,0.37,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+TOW,1.55,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+M240B,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+M2,0.29,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+M73,0.23,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+M10-8 Flamethrower,1.4,3148143301/TABS/vehicles/Israel/Cold war/Tanks/APC/IDF M113/M113.lua
+Becker 20mm Autocannon,0.37,3735646417/20mm.lua
