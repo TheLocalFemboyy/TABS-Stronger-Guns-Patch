@@ -1,2 +1,1 @@
-# TABS-Stronger-Guns-Patch
-[TABS] Stronger Guns Patch - Teardown mod patch
+https://steamcommunity.com/sharedfiles/filedetails/?id=3855904927
